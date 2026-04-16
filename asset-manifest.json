@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/style-hub/static/css/main.a9a44919.css",
+    "main.js": "/style-hub/static/js/main.ea798dff.js",
+    "index.html": "/style-hub/index.html",
+    "main.a9a44919.css.map": "/style-hub/static/css/main.a9a44919.css.map",
+    "main.ea798dff.js.map": "/style-hub/static/js/main.ea798dff.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a9a44919.css",
+    "static/js/main.ea798dff.js"
+  ]
+}
